@@ -13,3 +13,8 @@
 <h3>MySQL Error: "Access denied for user 'username'@'localhost' (using password: YES)"</h3>
 
 <p>This error means the MySQL user lacks the necessary database permissions. Check the username, password, and permissions.</p>
+
+
+<h3>Do you still have a problem?</h3>
+
+<p>Click <a href="https://github.com/anditv21/panel/issues/new/choose">here</a> to submit a bug report or feature request</p>
