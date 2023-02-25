@@ -1,7 +1,4 @@
 
-<details>
-
-<summary>Click to view FAQ</summary>
 
 <h3>What exactly does the panel do?</h3>
 
@@ -34,4 +31,3 @@ If you found a bug, feel free to report it <a href="https://github.com/anditv21/
 
 <p>Just like the default theme :)</p>
 <br>
-</details>
