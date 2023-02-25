@@ -1,7 +1,6 @@
+<h1>Please check <b>setup.php</b> after you are done with the setup or before you contact me/create an issue.</h1>
 <details>
 <summary>Setup</summary>
-
-<h1>Please check <b>setup.php</b> after you are done with the setup or before you contact me/create an issue.</h1>
 <ol>
   <li>Download the latest Release ZIP and the db.sql file from <a href="https://github.com/anditv21/panel/releases/latest/">here.</a></li>
   <li>Extract the files and upload them to your PHP host.</li>
@@ -23,7 +22,6 @@
 
 <details>
   <summary>Setup-Video</summary>
-<h1>Please check <b>setup.php</b> after you are done with the setup or before you contact me/create an issue.</h1>
   <a href="https://youtu.be/dnluF-0eRp0" target="_blanlk">Watch the Setup Tutorial on YouTube</a>
 </details>
 
