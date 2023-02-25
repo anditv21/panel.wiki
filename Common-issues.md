@@ -1,0 +1,15 @@
+<h3>setup.php: "PHP does not have read and write access to <code>usercontent/avatar</code>"</h3>
+
+<p>To resolve this issue, you can set the directory owner to the PHP user using the command <code>sudo chown -R www-data /var/www/</code> on Linux. This will give PHP read and write access to the <code>usercontent/avatar</code> directory.</p>
+
+<h3>Error 500: "Invalid command 'php_flag' perhaps misspelled or defined by a module not included in the server configuration"</h3>
+
+<p>If you encounter this error message, it means that your web space does not support the use of the <b>.htaccess</b> file. To fix this issue, you should delete the <b>.htaccess</b> file, as it is not necessary for your web space and may cause problems. The <b>.htaccess</b> file is only used to configure the PHP error log.</p>
+
+<h3>I am always redirected to e.g /panel...</h3>
+
+<p>If you are experiencing issues with incorrect redirects, it is likely due to an incorrect setting in the <b>app/core/Config.php</b> file. Double-check that the subdirectory in this file is set correctly, as this can affect how the application routes requests.</p>
+
+<h3>MySQL Error: "Access denied for user 'username'@'localhost' (using password: YES)"</h3>
+
+<p>This error means the MySQL user lacks the necessary database permissions. Check the username, password, and permissions.</p>
