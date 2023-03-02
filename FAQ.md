@@ -6,6 +6,9 @@
 
 Originally it was developed by <a href="https://github.com/znixbtw/">@znix</a> to license cheating software for e.g. CSGO.</p>
 
+<h3>How do I update the panel?</h3>
+
+<p>Download the latest release. And drag all files and folders except "/app/core" (this would overwrite your config) to your server.</p>
   
 <h3>Why do updates come so rarely and sometimes lead to bugs?</h3>
 
@@ -23,9 +26,6 @@ If you found a bug, feel free to report it <a href="https://github.com/anditv21/
 
 <p>Parts of the code are from old & private projects and have not been improved yet. <br> Feel free to create a pull request with improvements. ¯\_(ツ)_/¯ </p>
 
-<h3>How do I update the panel?</h3>
-
-<p>Download the latest release. And drag all files and folders except "/app/core" (this would overwrite your config) to your server.</p>
 
 <h3>hOw dO I SeTuP ThE mOdErN ThEmE?</h3>
 
