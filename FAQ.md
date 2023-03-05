@@ -1,4 +1,4 @@
-
+# Frequently Asked Questions
 
 <h3>What exactly does the panel do?</h3>
 
