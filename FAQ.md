@@ -4,7 +4,9 @@
 
 <p>Basically it is a system to license software. <br>
 
-Originally it was developed by <a href="https://github.com/znixbtw/">@znix</a> to license cheating software for e.g. CSGO.</p>
+Originally it was developed by <a href="https://github.com/znixbtw/">@znix</a> to license cheating software for e.g. CSGO. <br>
+However that doesn't mean it can only be used for that.
+</p>
 
 <h3>How do I update the panel?</h3>
 
