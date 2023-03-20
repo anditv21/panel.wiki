@@ -1,3 +1,16 @@
+<h3>C# Example: Error CS0246 The type or namespace name '....' could not be found...</h3>
+<p>
+<details>
+<summary>Click to see fix</summary>
+<ol>
+  <li>Right-click on the project name to open a context menu.</li>
+  <li>In the context menu, select "Manage NuGet Packages..." option.</li>
+  <li>This will open the "NuGet Package Manager" window.</li>
+  <li>Click on the "Restore" button in the top-right corner of the "NuGet Package Manager" window.</li>
+</ol> 
+</details>
+</p>
+
 <h3>setup.php: "PHP does not have read and write access to <code>usercontent/avatar</code>"</h3>
 
 <p>To resolve this issue, you can set the directory owner to the PHP user using the command <code>sudo chown -R www-data /var/www/</code> on Linux. This will give PHP read and write access to the <code>usercontent/avatar</code> directory.</p>
