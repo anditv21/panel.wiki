@@ -20,7 +20,7 @@
 
 <h2>Error 500: "Invalid command 'php_flag' perhaps misspelled or defined by a module not included in the server configuration"</h2>
 
-<p>If you encounter this error message, it means that your web space uses apache does not support the use of the <b>.htaccess</b> file. To fix this issue, you should delete the <b>.htaccess</b> file, as it is not necessary for your web space and may cause problems. The <b>.htaccess</b> file is only used to configure the PHP error log.</p>
+<p>If you encounter this error message, it means that your web space uses apache and does not support the use of the <b>.htaccess</b> file. To fix this issue, you should delete the <b>.htaccess</b> file, as it is not necessary for your web space and may cause problems. The <b>.htaccess</b> file is only used to configure the PHP error log.</p>
 
 <h3>I am always redirected to e.g /panel...</h3>
 
