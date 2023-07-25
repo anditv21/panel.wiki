@@ -1,4 +1,4 @@
-<h1>Please check <b>setup.php</b> and <a href="https://github.com/anditv21/panel/wiki/Common-issues">Common issues</a> after you are done with the setup or before you contact me/create an issue.</h1>
+<h1>Please check <b>setup.php</b> and <a href="https://github.com/anditv21/panel/wiki/Common-issues">Common issues</a> after you are done with the setup before you contact me/create an issue.</h1>
 <details>
 <summary>Setup</summary>
 <ol>
