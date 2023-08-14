@@ -22,9 +22,9 @@
 
 <p>If you encounter this error message, it means that your web space uses apache and does not support the use of the <b>.htaccess</b> file. To fix this issue, you should delete the <b>.htaccess</b> file, as it is not necessary for your web space and may cause problems. The <b>.htaccess</b> file is only used to configure the PHP error log.</p>
 
-<h3>I am always redirected to e.g /panel...</h3>
+<h3>I am always getting redirected to e.g /panel...</h3>
 
-<p>If you are experiencing issues with incorrect redirects, it is likely due to an incorrect setting in the <b>app/core/Config.php</b> file. Double-check that the subdirectory in this file is set correctly, as this can affect how the application routes requests.</p>
+<p>If you are experiencing issues with incorrect redirects, it is likely due to an incorrect setting in the <b>app/core/Config.php</b> file. Double-check that the subdirectory in this file is set correctly, as this can affect how the application routes requests. (and check the setup.php)</p>
 
 <h3>MySQL Error: "Access denied for user 'username'@'localhost' (using password: YES)"</h3>
 
