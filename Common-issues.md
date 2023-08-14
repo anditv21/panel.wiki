@@ -21,16 +21,39 @@
 <h2>Error 500: "Invalid command 'php_flag' perhaps misspelled or defined by a module not included in the server configuration"</h2>
 
 <p>If you encounter this error message, it means that your web space uses apache and does not support the use of the <b>.htaccess</b> file. To fix this issue, you should delete the <b>.htaccess</b> file, as it is not necessary for your web space and may cause problems. The <b>.htaccess</b> file is only used to configure the PHP error log.</p>
-
+<hr>
 <h3>I am always getting redirected to e.g /panel...</h3>
 
 <p>If you are experiencing issues with incorrect redirects, it is likely due to an incorrect setting in the <b>app/core/Config.php</b> file. Double-check that the subdirectory in this file is set correctly, as this can affect how the application routes requests. (and check the setup.php)</p>
-
+<hr>
 <h3>MySQL Error: "Access denied for user 'username'@'localhost' (using password: YES)"</h3>
-
 <p>This error means the MySQL user lacks the necessary database permissions. Check the username, password, and permissions.</p>
+<hr>
+<h3>"No such file or directory in C:\xampp\htdocs\..."</h3>
+<p>The panel doesn't work with xampp. Please use a free hoster if you want to test it.</p>
+<hr>
+<h3>Other problems when using free hoster</h3>
+<p>
+The hosters infinityfree and epizy can not be used to host the panel.
 
+<h1>Free host alternatives:</h1>
 
+<a href="https://www.000webhost.com/">000webhost</a>
+<br>
+<a href="https://www.awardspace.com/">awardspace</a>
+<br>
+<a href="https://byet.host/">byte-host</a>
+</p>
+
+<h1>Cheap paid host alternatives:</h1>
+
+<a href="https://www.hetzner.com/webhosting/">Hetzner</a>
+<br>
+<a href="https://www.digitalocean.com/products/cloudways/">Digital Ocean</a>
+<br>
+<a href="https://www.ionos.com/hosting/web-hosting/">IONOS</a>
+</p>
+<hr>
 <h3>Do you still have a problem?</h3>
 
 <p>Click <a href="https://github.com/anditv21/panel/issues/new/choose">here</a> to submit a bug report or feature request</p>
