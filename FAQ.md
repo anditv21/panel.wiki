@@ -19,7 +19,7 @@ Currently <a href="https://github.com/anditv21/">I`m</a> working on the panel al
 
 I try to test most before the release.
 <br>
-However, due to the many features of the panel and several ranks and themes, I do not always succeed.
+However, due to the many features of the panel and several ranks, I do not always succeed.
 <br>
 If you found a bug, feel free to report it <a href="https://github.com/anditv21/panel/issues/">here</a> or via discord.
 </p>
@@ -29,7 +29,4 @@ If you found a bug, feel free to report it <a href="https://github.com/anditv21/
 <p>Parts of the code are from old & private projects and have not been improved yet. <br> Feel free to create a pull request with improvements. ¯\_(ツ)_/¯ </p>
 
 
-<h3>hOw dO I SeTuP ThE mOdErN ThEmE?</h3>
-
-<p>Just like the default theme :)</p>
 <br>
