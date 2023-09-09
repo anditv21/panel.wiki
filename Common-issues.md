@@ -11,6 +11,22 @@
 </details>
 </p>
 
+<h2>Discord Bot Example: Value error: Invalid response format: 'status' not found or not 'success'</h2>
+<p>
+<details>
+<summary>Click to see fix</summary>
+<ol>
+  <li>Run the bot on the same server as the api.</li>
+  or
+  <li>Go to <a href="https://www.ipchicken.com/">IP Chicken</a> on the device on which the bot should run.</li>
+  <li>Click on Admin in the panel navbar.</li>
+  <li>Click on IP Whitelist</li>
+  <li>Add the IP Address from IP Chicken</li>
+</ol> 
+</details>
+</p>
+
+
 <h2>setup.php: "Please change your PHP version to <code>8.0</code> or higher"</h2>
 <p>The panel needs certain functions that are only available in PHP 8.0.</p>
 
