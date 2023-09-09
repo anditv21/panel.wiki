@@ -7,6 +7,8 @@
   <li><a href="https://github.com/Jasmisek/znix-panel-loader">C++ Loader by Jasmisek</a></li>
   <li><a href="https://github.com/anditv21/panel/tree/main/.examples/Python-API-Example">Python API-Example by anditv21</a></li>
   <li><a href="https://github.com/anditv21/panel/tree/main/.examples/JavaScript-API-Example">JavaScript API-Example by anditv21</a></li>
+
+  <li><a href="https://github.com/anditv21/panel/tree/main/bot">Discord Bot Example by anditv21</a></li>
 </ul>
 </details>
 <details>
