@@ -7,10 +7,6 @@
 Originally it was developed by <a href="https://github.com/znixbtw/">@znix</a> to license cheating software for e.g. CSGO. <br>
 However that doesn't mean it can only be used for that.
 </p>
-
-<h3>How do I update the panel?</h3>
-
-<p>Download the latest release. And drag all files and folders except "/app/core" (this would overwrite your config) to your server. <br> However, if you have already missed some updates you should reinstall the panel completely. </p>
   
 <h3>Why do updates come so rarely and sometimes lead to bugs?</h3>
 
