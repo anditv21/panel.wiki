@@ -33,8 +33,8 @@
   <li>Click on "Add Site". Enter a nickname for the site and the domain you are using.</li>
   <li>Select your prefered widget mode & click "Save".</li>
   <li>Go to the system settings in the panel.</li>
-  <li>Paste your Site secret and click "update"</li>
-  <li>Paste your Site key and click "update"</li>
+  <li>Paste your Site secret and click "update."</li>
+  <li>Paste your Site key and click "update".</li>
   </ol>
 </details>
   <details>
