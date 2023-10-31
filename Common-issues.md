@@ -52,7 +52,7 @@ or
 
 
 <h2>setup.php: "Please change your PHP version to <code>8.0</code> or higher"</h2>
-<p>The panel needs certain functions that are only available in PHP 8.0.</p>
+<p>The panel needs certain functions that are only available in PHP 8.0.x</p>
 
 <h2>setup.php: "PHP does not have read and write access to <code>usercontent/avatar</code>"</h2>
 
