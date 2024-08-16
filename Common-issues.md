@@ -74,7 +74,7 @@ or
 <hr>
 <h3>Other problems when using free hoster</h3>
 <p>
-The hosters infinityfree and epizy can not be used to host the panel.
+The hosters <b>infinityfree </b> and <b>epizy</b> can <b>NOT</b> be used to host the panel.
 
 <h1>Free host alternatives:</h1>
 
